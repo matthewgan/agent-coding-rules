@@ -1,0 +1,10 @@
+---
+description: "Repo-wide engineering standards (keep short)"
+alwaysApply: true
+---
+
+# Core standards
+- Prefer small, reviewable diffs; do not refactor unrelated code.
+- Always update or add tests when changing behavior.
+- If you make assumptions, list them explicitly before coding.
+- After edits: run the fastest relevant checks (lint/unit) and report results + any failures.

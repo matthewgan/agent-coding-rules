@@ -1,0 +1,10 @@
+---
+description: "React/UI conventions"
+globs: "src/**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Frontend
+- Follow existing component patterns in this repo (copy from nearest neighbor).
+- Keep components pure; move side effects to hooks/services.
+- Accessibility: labels for inputs, button names, keyboard nav for dialogs.

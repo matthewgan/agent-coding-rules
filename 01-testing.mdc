@@ -1,0 +1,10 @@
+---
+description: "Test expectations"
+globs: "**/*"
+alwaysApply: false
+---
+
+# Testing
+- New features must include tests that fail before the fix and pass after.
+- If tests are flaky or slow, isolate and document why.
+- When you add tests, explain what behavior is covered and what isn’t.
